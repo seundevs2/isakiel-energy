@@ -8,6 +8,7 @@ const navLinks = [
   { href: '/products', label: 'Products' },
   { href: '/why-us', label: 'Why IsaKiel' },
   { href: '/contact', label: 'Contact' },
+  { href: '/tools.html', label: '🔧 Tools' },
 ]
 
 export default function Header() {
